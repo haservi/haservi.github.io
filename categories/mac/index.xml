@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo -- 0.125.7</generator>
     <language>ko</language>
-    <lastBuildDate>Wed, 18 Jun 2025 10:01:43 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:46:42 +0900</lastBuildDate>
     <atom:link href="https://haservi.github.io/categories/mac/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mac iTerm2에서 zsh 자동완성 설정하기</title>
+      <link>https://haservi.github.io/posts/tips/mac-iterm2-zsh-autocomplet/</link>
+      <pubDate>Thu, 17 Dec 2026 18:46:42 +0900</pubDate>
+      <guid>https://haservi.github.io/posts/tips/mac-iterm2-zsh-autocomplet/</guid>
+      <description>zsh 플러그인으로 Tab 자동완성, 회색 추천, 문법 색상, Docker 자동완성 설정하기</description>
+    </item>
     <item>
       <title>Mac에서 이미지 파일 이름 일괄 변경하는 방법</title>
       <link>https://haservi.github.io/posts/tips/mac-imagefile-renames/</link>

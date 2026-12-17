@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://haservi.github.io/posts/tips/mac-iterm2-zsh-autocomplet/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
     <loc>https://haservi.github.io/posts/review/hanbit/11-ai-agents-for-problem-solving/</loc>
     <lastmod>2026-11-22T08:25:36+09:00</lastmod>
   </url><url>
@@ -251,22 +254,43 @@
     <loc>https://haservi.github.io/posts/books/large-scale-system-design-learned-from-virtual-interviews/</loc>
     <lastmod>2023-12-02T22:28:29+09:00</lastmod>
   </url><url>
+    <loc>https://haservi.github.io/categories/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
+    <loc>https://haservi.github.io/tags/docker/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
+    <loc>https://haservi.github.io/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
+    <loc>https://haservi.github.io/tags/iterm2/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
+    <loc>https://haservi.github.io/tags/mac/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
+    <loc>https://haservi.github.io/categories/mac/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
+    <loc>https://haservi.github.io/posts/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
+    <loc>https://haservi.github.io/tags/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
+    <loc>https://haservi.github.io/categories/tips/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
+    <loc>https://haservi.github.io/tags/zsh/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
+    <loc>https://haservi.github.io/tags/%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1/</loc>
+    <lastmod>2026-12-17T18:46:42+09:00</lastmod>
+  </url><url>
     <loc>https://haservi.github.io/tags/ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/</loc>
     <lastmod>2026-11-22T08:25:36+09:00</lastmod>
   </url><url>
-    <loc>https://haservi.github.io/categories/</loc>
-    <lastmod>2026-11-22T08:25:36+09:00</lastmod>
-  </url><url>
-    <loc>https://haservi.github.io/</loc>
-    <lastmod>2026-11-22T08:25:36+09:00</lastmod>
-  </url><url>
     <loc>https://haservi.github.io/tags/llm/</loc>
-    <lastmod>2026-11-22T08:25:36+09:00</lastmod>
-  </url><url>
-    <loc>https://haservi.github.io/posts/</loc>
-    <lastmod>2026-11-22T08:25:36+09:00</lastmod>
-  </url><url>
-    <loc>https://haservi.github.io/tags/</loc>
     <lastmod>2026-11-22T08:25:36+09:00</lastmod>
   </url><url>
     <loc>https://haservi.github.io/categories/%EB%82%98%EB%8A%94%EB%A6%AC%EB%B7%B0%EC%96%B4%EB%8B%A4-2026/</loc>
@@ -306,9 +330,6 @@
     <lastmod>2026-07-29T00:30:00+09:00</lastmod>
   </url><url>
     <loc>https://haservi.github.io/tags/sysdm.cpl/</loc>
-    <lastmod>2026-07-29T00:30:00+09:00</lastmod>
-  </url><url>
-    <loc>https://haservi.github.io/categories/tips/</loc>
     <lastmod>2026-07-29T00:30:00+09:00</lastmod>
   </url><url>
     <loc>https://haservi.github.io/tags/window/</loc>
@@ -368,13 +389,7 @@
     <loc>https://haservi.github.io/categories/devops/</loc>
     <lastmod>2025-11-19T20:13:25+09:00</lastmod>
   </url><url>
-    <loc>https://haservi.github.io/tags/docker/</loc>
-    <lastmod>2025-11-19T20:13:25+09:00</lastmod>
-  </url><url>
     <loc>https://haservi.github.io/tags/hashicorp/</loc>
-    <lastmod>2025-11-19T20:13:25+09:00</lastmod>
-  </url><url>
-    <loc>https://haservi.github.io/tags/mac/</loc>
     <lastmod>2025-11-19T20:13:25+09:00</lastmod>
   </url><url>
     <loc>https://haservi.github.io/categories/security/</loc>
@@ -399,9 +414,6 @@
     <lastmod>2025-06-18T10:01:43+09:00</lastmod>
   </url><url>
     <loc>https://haservi.github.io/tags/finder/</loc>
-    <lastmod>2025-06-18T10:01:43+09:00</lastmod>
-  </url><url>
-    <loc>https://haservi.github.io/categories/mac/</loc>
     <lastmod>2025-06-18T10:01:43+09:00</lastmod>
   </url><url>
     <loc>https://haservi.github.io/tags/development/</loc>

@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo -- 0.125.7</generator>
     <language>ko</language>
-    <lastBuildDate>Sun, 22 Nov 2026 08:25:36 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:46:42 +0900</lastBuildDate>
     <atom:link href="https://haservi.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mac iTerm2에서 zsh 자동완성 설정하기</title>
+      <link>https://haservi.github.io/posts/tips/mac-iterm2-zsh-autocomplet/</link>
+      <pubDate>Thu, 17 Dec 2026 18:46:42 +0900</pubDate>
+      <guid>https://haservi.github.io/posts/tips/mac-iterm2-zsh-autocomplet/</guid>
+      <description>zsh 플러그인으로 Tab 자동완성, 회색 추천, 문법 색상, Docker 자동완성 설정하기</description>
+    </item>
     <item>
       <title>[도서 리뷰] 문제 해결을 위한 AI 에이전트 설계</title>
       <link>https://haservi.github.io/posts/review/hanbit/11-ai-agents-for-problem-solving/</link>
