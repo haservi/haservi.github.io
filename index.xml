@@ -824,12 +824,5 @@ ex) 완성해야 하는 이름이 세 글자면 AAA, 네 글자면 AAAA
 책의 챕터는 12장 정도로 돼어 있으며, 챕터마다 설계해야 하는 서비스가 다릅니다.
 책의 내용은 가상 면접을 하는 것처럼 면접관이 프로젝트에 대해 설계를 요청하면, 면접자는 해당 프로젝트의 서비스의 목적과 규모 등에 맞게 질문과 답변을 하는 방식입니다.</description>
     </item>
-    <item>
-      <title></title>
-      <link>https://haservi.github.io/projects/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://haservi.github.io/projects/</guid>
-      <description>projects</description>
-    </item>
   </channel>
 </rss>

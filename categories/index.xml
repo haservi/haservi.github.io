@@ -42,20 +42,6 @@
       <description></description>
     </item>
     <item>
-      <title>Book Review</title>
-      <link>https://haservi.github.io/categories/book-review/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://haservi.github.io/categories/book-review/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Review</title>
-      <link>https://haservi.github.io/categories/review/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://haservi.github.io/categories/review/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Window</title>
       <link>https://haservi.github.io/categories/window/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -214,6 +200,13 @@
       <link>https://haservi.github.io/categories/spring/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://haservi.github.io/categories/spring/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Review</title>
+      <link>https://haservi.github.io/categories/review/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://haservi.github.io/categories/review/</guid>
       <description></description>
     </item>
     <item>
