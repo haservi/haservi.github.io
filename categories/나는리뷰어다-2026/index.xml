@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo -- 0.125.7</generator>
     <language>ko</language>
-    <lastBuildDate>Sun, 22 Nov 2026 08:25:36 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:48:38 +0900</lastBuildDate>
     <atom:link href="https://haservi.github.io/categories/%EB%82%98%EB%8A%94%EB%A6%AC%EB%B7%B0%EC%96%B4%EB%8B%A4-2026/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[도서 리뷰] 언리얼 엔진 5 마스터 클래스</title>
+      <link>https://haservi.github.io/posts/review/hanbit/12-unreal-engine5-masterclass/</link>
+      <pubDate>Tue, 22 Dec 2026 21:48:38 +0900</pubDate>
+      <guid>https://haservi.github.io/posts/review/hanbit/12-unreal-engine5-masterclass/</guid>
+      <description>나는리뷰어다 2026년 12월 신청 도서 리뷰</description>
+    </item>
     <item>
       <title>[도서 리뷰] 문제 해결을 위한 AI 에이전트 설계</title>
       <link>https://haservi.github.io/posts/review/hanbit/11-ai-agents-for-problem-solving/</link>
